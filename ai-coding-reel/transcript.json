@@ -1,0 +1,667 @@
+{
+  "text": "Stop letting AI write your code for you. Use these four prompts to actually learn it. Code one, slash explain, paste any snippet and ask it to walk through every line like a mentor. You go from guessing to getting it. Code two, slash debug, never ask for the fix. Ask for one hint at a time until you solve it yourself. Code three, slash drill. Tell AI to quiz you with tiny five minute challenges on what you just learned. And I saved the best one for last. Code four, slash review. Write your own solution first. Then let AI critique it like a senior engineer. Hit follow so you build smarter with AI every day.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.98,
+      "text": "Stop letting AI write your code for you."
+    },
+    {
+      "start": 2.2,
+      "end": 3.98,
+      "text": "Use these four prompts to actually learn it."
+    },
+    {
+      "start": 4.18,
+      "end": 6.24,
+      "text": "Code one, slash explain, paste any snippet"
+    },
+    {
+      "start": 6.24,
+      "end": 8.42,
+      "text": "and ask it to walk through every line like a mentor."
+    },
+    {
+      "start": 8.64,
+      "end": 10.08,
+      "text": "You go from guessing to getting it."
+    },
+    {
+      "start": 10.28,
+      "end": 12.78,
+      "text": "Code two, slash debug, never ask for the fix."
+    },
+    {
+      "start": 13.02,
+      "end": 15.32,
+      "text": "Ask for one hint at a time until you solve it yourself."
+    },
+    {
+      "start": 15.76,
+      "end": 16.94,
+      "text": "Code three, slash drill."
+    },
+    {
+      "start": 17.12,
+      "end": 19.4,
+      "text": "Tell AI to quiz you with tiny five minute challenges"
+    },
+    {
+      "start": 19.4,
+      "end": 20.4,
+      "text": "on what you just learned."
+    },
+    {
+      "start": 20.52,
+      "end": 22.02,
+      "text": "And I saved the best one for last."
+    },
+    {
+      "start": 22.44,
+      "end": 23.5,
+      "text": "Code four, slash review."
+    },
+    {
+      "start": 23.88,
+      "end": 24.98,
+      "text": "Write your own solution first."
+    },
+    {
+      "start": 25.18,
+      "end": 27.42,
+      "text": "Then let AI critique it like a senior engineer."
+    },
+    {
+      "start": 27.42,
+      "end": 30.26,
+      "text": "Hit follow so you build smarter with AI every day."
+    }
+  ],
+  "words": [
+    {
+      "word": "Stop",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": "letting",
+      "start": 0.3,
+      "end": 0.56
+    },
+    {
+      "word": "AI",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "word": "write",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "word": "your",
+      "start": 1.12,
+      "end": 1.32
+    },
+    {
+      "word": "code",
+      "start": 1.32,
+      "end": 1.54
+    },
+    {
+      "word": "for",
+      "start": 1.54,
+      "end": 1.76
+    },
+    {
+      "word": "you.",
+      "start": 1.76,
+      "end": 1.98
+    },
+    {
+      "word": "Use",
+      "start": 2.2,
+      "end": 2.2
+    },
+    {
+      "word": "these",
+      "start": 2.2,
+      "end": 2.48
+    },
+    {
+      "word": "four",
+      "start": 2.48,
+      "end": 2.7
+    },
+    {
+      "word": "prompts",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "word": "to",
+      "start": 2.92,
+      "end": 3.22
+    },
+    {
+      "word": "actually",
+      "start": 3.22,
+      "end": 3.44
+    },
+    {
+      "word": "learn",
+      "start": 3.44,
+      "end": 3.72
+    },
+    {
+      "word": "it.",
+      "start": 3.72,
+      "end": 3.98
+    },
+    {
+      "word": "Code",
+      "start": 4.18,
+      "end": 4.18
+    },
+    {
+      "word": "one,",
+      "start": 4.18,
+      "end": 4.54
+    },
+    {
+      "word": "slash",
+      "start": 4.64,
+      "end": 4.84
+    },
+    {
+      "word": "explain,",
+      "start": 4.84,
+      "end": 5.26
+    },
+    {
+      "word": "paste",
+      "start": 5.58,
+      "end": 5.7
+    },
+    {
+      "word": "any",
+      "start": 5.7,
+      "end": 6.02
+    },
+    {
+      "word": "snippet",
+      "start": 6.02,
+      "end": 6.24
+    },
+    {
+      "word": "and",
+      "start": 6.24,
+      "end": 6.6
+    },
+    {
+      "word": "ask",
+      "start": 6.6,
+      "end": 6.76
+    },
+    {
+      "word": "it",
+      "start": 6.76,
+      "end": 6.94
+    },
+    {
+      "word": "to",
+      "start": 6.94,
+      "end": 7.06
+    },
+    {
+      "word": "walk",
+      "start": 7.06,
+      "end": 7.22
+    },
+    {
+      "word": "through",
+      "start": 7.22,
+      "end": 7.44
+    },
+    {
+      "word": "every",
+      "start": 7.44,
+      "end": 7.68
+    },
+    {
+      "word": "line",
+      "start": 7.68,
+      "end": 7.9
+    },
+    {
+      "word": "like",
+      "start": 7.9,
+      "end": 8.12
+    },
+    {
+      "word": "a",
+      "start": 8.12,
+      "end": 8.24
+    },
+    {
+      "word": "mentor.",
+      "start": 8.24,
+      "end": 8.42
+    },
+    {
+      "word": "You",
+      "start": 8.64,
+      "end": 8.7
+    },
+    {
+      "word": "go",
+      "start": 8.7,
+      "end": 8.9
+    },
+    {
+      "word": "from",
+      "start": 8.9,
+      "end": 9.08
+    },
+    {
+      "word": "guessing",
+      "start": 9.08,
+      "end": 9.36
+    },
+    {
+      "word": "to",
+      "start": 9.36,
+      "end": 9.58
+    },
+    {
+      "word": "getting",
+      "start": 9.58,
+      "end": 9.8
+    },
+    {
+      "word": "it.",
+      "start": 9.8,
+      "end": 10.08
+    },
+    {
+      "word": "Code",
+      "start": 10.28,
+      "end": 10.28
+    },
+    {
+      "word": "two,",
+      "start": 10.28,
+      "end": 10.64
+    },
+    {
+      "word": "slash",
+      "start": 10.9,
+      "end": 11.16
+    },
+    {
+      "word": "debug,",
+      "start": 11.16,
+      "end": 11.48
+    },
+    {
+      "word": "never",
+      "start": 11.78,
+      "end": 11.98
+    },
+    {
+      "word": "ask",
+      "start": 11.98,
+      "end": 12.2
+    },
+    {
+      "word": "for",
+      "start": 12.2,
+      "end": 12.34
+    },
+    {
+      "word": "the",
+      "start": 12.34,
+      "end": 12.48
+    },
+    {
+      "word": "fix.",
+      "start": 12.48,
+      "end": 12.78
+    },
+    {
+      "word": "Ask",
+      "start": 13.02,
+      "end": 13.24
+    },
+    {
+      "word": "for",
+      "start": 13.24,
+      "end": 13.42
+    },
+    {
+      "word": "one",
+      "start": 13.42,
+      "end": 13.58
+    },
+    {
+      "word": "hint",
+      "start": 13.58,
+      "end": 13.7
+    },
+    {
+      "word": "at",
+      "start": 13.7,
+      "end": 13.86
+    },
+    {
+      "word": "a",
+      "start": 13.86,
+      "end": 14.0
+    },
+    {
+      "word": "time",
+      "start": 14.0,
+      "end": 14.18
+    },
+    {
+      "word": "until",
+      "start": 14.18,
+      "end": 14.4
+    },
+    {
+      "word": "you",
+      "start": 14.4,
+      "end": 14.62
+    },
+    {
+      "word": "solve",
+      "start": 14.62,
+      "end": 14.78
+    },
+    {
+      "word": "it",
+      "start": 14.78,
+      "end": 14.9
+    },
+    {
+      "word": "yourself.",
+      "start": 14.9,
+      "end": 15.32
+    },
+    {
+      "word": "Code",
+      "start": 15.76,
+      "end": 15.76
+    },
+    {
+      "word": "three,",
+      "start": 15.76,
+      "end": 16.22
+    },
+    {
+      "word": "slash",
+      "start": 16.4,
+      "end": 16.66
+    },
+    {
+      "word": "drill.",
+      "start": 16.66,
+      "end": 16.94
+    },
+    {
+      "word": "Tell",
+      "start": 17.12,
+      "end": 17.34
+    },
+    {
+      "word": "AI",
+      "start": 17.34,
+      "end": 17.56
+    },
+    {
+      "word": "to",
+      "start": 17.56,
+      "end": 17.74
+    },
+    {
+      "word": "quiz",
+      "start": 17.74,
+      "end": 17.9
+    },
+    {
+      "word": "you",
+      "start": 17.9,
+      "end": 18.06
+    },
+    {
+      "word": "with",
+      "start": 18.06,
+      "end": 18.28
+    },
+    {
+      "word": "tiny",
+      "start": 18.28,
+      "end": 18.48
+    },
+    {
+      "word": "five",
+      "start": 18.48,
+      "end": 18.84
+    },
+    {
+      "word": "minute",
+      "start": 18.84,
+      "end": 19.0
+    },
+    {
+      "word": "challenges",
+      "start": 19.0,
+      "end": 19.4
+    },
+    {
+      "word": "on",
+      "start": 19.4,
+      "end": 19.66
+    },
+    {
+      "word": "what",
+      "start": 19.66,
+      "end": 19.8
+    },
+    {
+      "word": "you",
+      "start": 19.8,
+      "end": 19.9
+    },
+    {
+      "word": "just",
+      "start": 19.9,
+      "end": 20.12
+    },
+    {
+      "word": "learned.",
+      "start": 20.12,
+      "end": 20.4
+    },
+    {
+      "word": "And",
+      "start": 20.52,
+      "end": 20.68
+    },
+    {
+      "word": "I",
+      "start": 20.68,
+      "end": 20.86
+    },
+    {
+      "word": "saved",
+      "start": 20.86,
+      "end": 21.0
+    },
+    {
+      "word": "the",
+      "start": 21.0,
+      "end": 21.18
+    },
+    {
+      "word": "best",
+      "start": 21.18,
+      "end": 21.34
+    },
+    {
+      "word": "one",
+      "start": 21.34,
+      "end": 21.48
+    },
+    {
+      "word": "for",
+      "start": 21.48,
+      "end": 21.64
+    },
+    {
+      "word": "last.",
+      "start": 21.64,
+      "end": 22.02
+    },
+    {
+      "word": "Code",
+      "start": 22.44,
+      "end": 22.44
+    },
+    {
+      "word": "four,",
+      "start": 22.44,
+      "end": 22.76
+    },
+    {
+      "word": "slash",
+      "start": 22.98,
+      "end": 23.22
+    },
+    {
+      "word": "review.",
+      "start": 23.22,
+      "end": 23.5
+    },
+    {
+      "word": "Write",
+      "start": 23.88,
+      "end": 23.88
+    },
+    {
+      "word": "your",
+      "start": 23.88,
+      "end": 24.04
+    },
+    {
+      "word": "own",
+      "start": 24.04,
+      "end": 24.22
+    },
+    {
+      "word": "solution",
+      "start": 24.22,
+      "end": 24.56
+    },
+    {
+      "word": "first.",
+      "start": 24.56,
+      "end": 24.98
+    },
+    {
+      "word": "Then",
+      "start": 25.18,
+      "end": 25.34
+    },
+    {
+      "word": "let",
+      "start": 25.34,
+      "end": 25.56
+    },
+    {
+      "word": "AI",
+      "start": 25.56,
+      "end": 25.9
+    },
+    {
+      "word": "critique",
+      "start": 25.9,
+      "end": 26.24
+    },
+    {
+      "word": "it",
+      "start": 26.24,
+      "end": 26.4
+    },
+    {
+      "word": "like",
+      "start": 26.4,
+      "end": 26.56
+    },
+    {
+      "word": "a",
+      "start": 26.56,
+      "end": 26.76
+    },
+    {
+      "word": "senior",
+      "start": 26.76,
+      "end": 26.94
+    },
+    {
+      "word": "engineer.",
+      "start": 26.94,
+      "end": 27.42
+    },
+    {
+      "word": "Hit",
+      "start": 27.42,
+      "end": 27.8
+    },
+    {
+      "word": "follow",
+      "start": 27.8,
+      "end": 28.06
+    },
+    {
+      "word": "so",
+      "start": 28.06,
+      "end": 28.46
+    },
+    {
+      "word": "you",
+      "start": 28.46,
+      "end": 28.6
+    },
+    {
+      "word": "build",
+      "start": 28.6,
+      "end": 28.82
+    },
+    {
+      "word": "smarter",
+      "start": 28.82,
+      "end": 29.14
+    },
+    {
+      "word": "with",
+      "start": 29.14,
+      "end": 29.5
+    },
+    {
+      "word": "AI",
+      "start": 29.5,
+      "end": 29.68
+    },
+    {
+      "word": "every",
+      "start": 29.68,
+      "end": 29.94
+    },
+    {
+      "word": "day.",
+      "start": 29.94,
+      "end": 30.26
+    }
+  ]
+}

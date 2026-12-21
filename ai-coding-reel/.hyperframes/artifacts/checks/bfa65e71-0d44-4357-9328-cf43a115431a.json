@@ -1,0 +1,1519 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 15 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\HomePC\\Downloads\\videos editing\\ai-coding-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#cap-0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "1.98",
+          "data-track-index": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 158.81,
+          "y": 901,
+          "width": 762.38,
+          "height": 118
+        },
+        "time": 1.681,
+        "rect": {
+          "left": 158.81,
+          "top": 901,
+          "right": 921.19,
+          "bottom": 1019,
+          "width": 762.38,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Stop letting AI write your code for you.",
+        "message": "<p> \"Stop letting AI write your code for you.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.681,
+        "lastSeen": 1.681,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.681
+        ]
+      },
+      {
+        "selector": "#cap-2",
+        "dataAttributes": {
+          "data-start": "4.18",
+          "data-duration": "2.06",
+          "data-track-index": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 146.42,
+          "y": 901,
+          "width": 787.16,
+          "height": 118
+        },
+        "time": 5.043,
+        "rect": {
+          "left": 146.42,
+          "top": 901,
+          "right": 933.58,
+          "bottom": 1019,
+          "width": 787.16,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Code one, slash explain, paste any snippet",
+        "message": "<p> \"Code one, slash explain, paste any snippet\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.043,
+        "lastSeen": 5.043,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.043
+        ]
+      },
+      {
+        "selector": "#cap-3",
+        "dataAttributes": {
+          "data-start": "6.24",
+          "data-duration": "2.18",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 178.45,
+          "y": 901,
+          "width": 723.1,
+          "height": 118
+        },
+        "time": 8.406,
+        "rect": {
+          "left": 178.45,
+          "top": 901,
+          "right": 901.55,
+          "bottom": 1019,
+          "width": 723.1,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "and ask it to walk through every line like a men",
+        "message": "<p> \"and ask it to walk through every line like a men\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.406,
+        "lastSeen": 8.406,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.406
+        ]
+      },
+      {
+        "selector": "#cap-5",
+        "dataAttributes": {
+          "data-start": "10.28",
+          "data-duration": "2.5",
+          "data-track-index": "5"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 155.83,
+          "y": 901,
+          "width": 768.33,
+          "height": 118
+        },
+        "time": 11.768,
+        "rect": {
+          "left": 155.83,
+          "top": 901,
+          "right": 924.16,
+          "bottom": 1019,
+          "width": 768.33,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Code two, slash debug, never ask for the fix.",
+        "message": "<p> \"Code two, slash debug, never ask for the fix.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.768,
+        "lastSeen": 11.768,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.768
+        ]
+      },
+      {
+        "selector": "#cap-6",
+        "dataAttributes": {
+          "data-start": "13.02",
+          "data-duration": "2.3",
+          "data-track-index": "6"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 154.45,
+          "y": 901,
+          "width": 771.08,
+          "height": 118
+        },
+        "time": 15.13,
+        "rect": {
+          "left": 154.45,
+          "top": 901,
+          "right": 925.53,
+          "bottom": 1019,
+          "width": 771.08,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Ask for one hint at a time until you solve it yo",
+        "message": "<p> \"Ask for one hint at a time until you solve it yo\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.13,
+        "lastSeen": 15.13,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.13
+        ]
+      },
+      {
+        "selector": "#cap-8",
+        "dataAttributes": {
+          "data-start": "17.12",
+          "data-duration": "2.28",
+          "data-track-index": "8"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 188.77,
+          "y": 901,
+          "width": 702.46,
+          "height": 118
+        },
+        "time": 18.492,
+        "rect": {
+          "left": 188.77,
+          "top": 901,
+          "right": 891.23,
+          "bottom": 1019,
+          "width": 702.46,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tell AI to quiz you with tiny five minute challe",
+        "message": "<p> \"Tell AI to quiz you with tiny five minute challe\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.492,
+        "lastSeen": 18.492,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.492
+        ]
+      },
+      {
+        "selector": "#cap-10",
+        "dataAttributes": {
+          "data-start": "20.52",
+          "data-duration": "1.5",
+          "data-track-index": "10"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 167.23,
+          "y": 930.5,
+          "width": 745.54,
+          "height": 59
+        },
+        "time": 21.854,
+        "rect": {
+          "left": 167.23,
+          "top": 930.5,
+          "right": 912.77,
+          "bottom": 989.5,
+          "width": 745.54,
+          "height": 59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "And I saved the best one for last.",
+        "message": "<p> \"And I saved the best one for last.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 21.854,
+        "lastSeen": 21.854,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.854
+        ]
+      },
+      {
+        "selector": "#cap-13",
+        "dataAttributes": {
+          "data-start": "25.18",
+          "data-duration": "2.24",
+          "data-track-index": "13"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 163.42,
+          "y": 901,
+          "width": 753.14,
+          "height": 118
+        },
+        "time": 25.217,
+        "rect": {
+          "left": 163.42,
+          "top": 901,
+          "right": 916.56,
+          "bottom": 1019,
+          "width": 753.14,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Then let AI critique it like a senior engineer.",
+        "message": "<p> \"Then let AI critique it like a senior engineer.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.217,
+        "lastSeen": 25.217,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.217
+        ]
+      },
+      {
+        "selector": "#cap-14",
+        "dataAttributes": {
+          "data-start": "27.42",
+          "data-duration": "2.84",
+          "data-track-index": "14"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 141.61,
+          "y": 901,
+          "width": 796.77,
+          "height": 118
+        },
+        "time": 28.579,
+        "rect": {
+          "left": 141.61,
+          "top": 901,
+          "right": 938.38,
+          "bottom": 1019,
+          "width": 796.77,
+          "height": 118
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Hit follow so you build smarter with AI every da",
+        "message": "<p> \"Hit follow so you build smarter with AI every da\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.579,
+        "lastSeen": 30.227,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          28.579,
+          30.227
+        ]
+      }
+    ],
+    "duration": 30.26,
+    "samples": [
+      1.681,
+      5.043,
+      8.406,
+      11.768,
+      15.13,
+      18.492,
+      21.854,
+      25.217,
+      28.579,
+      30.227
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.681,
+      8.406,
+      15.13,
+      21.854,
+      28.579
+    ],
+    "checked": 5,
+    "passed": 5
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Stop letting AI write your code for you.\" (8 words) is on screen 2.00 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Stop letting AI write your code for you.",
+        "selector": "#cap-0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 158.81,
+          "y": 901,
+          "width": 762.3800000000001,
+          "height": 118
+        },
+        "time": 0,
+        "words": 8,
+        "seconds": 2.004,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 0.125,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 0.249,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 0.374,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 1.619,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 1.743,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 1.868,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 1.992,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 2.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.241,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.366,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Use these four prompts to actually learn it.\" (8 words) is on screen 1.76 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Use these four prompts to actually learn it.",
+        "selector": "#cap-1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 149.56,
+          "y": 901,
+          "width": 780.8800000000001,
+          "height": 118
+        },
+        "time": 2.241,
+        "words": 8,
+        "seconds": 1.76,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 1.868,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.992,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.241,
+            "opacity": 0.6,
+            "heightPx": 118
+          },
+          {
+            "time": 2.366,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 2.491,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 2.615,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 3.611,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 3.736,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 3.86,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 3.985,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 4.109,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.234,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.358,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"and ask it to walk through every line like a mentor.\" (11 words) is on screen 2.16 s (±0.01 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "and ask it to walk through every line like a mentor.",
+        "selector": "#cap-3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 178.45,
+          "y": 901,
+          "width": 723.0999999999999,
+          "height": 118
+        },
+        "time": 6.273,
+        "words": 11,
+        "seconds": 2.164,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 5.977,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.102,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.226,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.351,
+            "opacity": 0.96,
+            "heightPx": 118
+          },
+          {
+            "time": 6.475,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 6.6,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 6.724,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 7.97,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 8.094,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 8.219,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 8.343,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 8.468,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.592,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.717,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"You go from guessing to getting it.\" (7 words) is on screen 1.43 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "You go from guessing to getting it.",
+        "selector": "#cap-4",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 149.77,
+          "y": 930.5,
+          "width": 780.46,
+          "height": 59
+        },
+        "time": 8.67,
+        "words": 7,
+        "seconds": 1.432,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 8.343,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.468,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.592,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.717,
+            "opacity": 0.83,
+            "heightPx": 59
+          },
+          {
+            "time": 8.841,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 8.966,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 9.09,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 9.713,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 9.838,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 9.962,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 10.087,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 10.211,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.336,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.46,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Ask for one hint at a time until you solve it yourself.\" (12 words) is on screen 2.27 s (±0.01 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Ask for one hint at a time until you solve it yourself.",
+        "selector": "#cap-6",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 154.45,
+          "y": 901,
+          "width": 771.0799999999999,
+          "height": 118
+        },
+        "time": 13.067,
+        "words": 12,
+        "seconds": 2.273,
+        "floorSeconds": 3.075,
+        "measured": [
+          {
+            "time": 12.702,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.826,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.951,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.075,
+            "opacity": 0.74,
+            "heightPx": 118
+          },
+          {
+            "time": 13.2,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 13.324,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 13.449,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 14.943,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 15.068,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 15.192,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 15.317,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 15.441,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.566,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.69,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Code three, slash drill.\" (4 words) is on screen 1.16 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Code three, slash drill.",
+        "selector": "#cap-7",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 286.42,
+          "y": 930.5,
+          "width": 507.13999999999993,
+          "height": 59
+        },
+        "time": 15.807,
+        "words": 4,
+        "seconds": 1.16,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 15.441,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.566,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.69,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.815,
+            "opacity": 0.67,
+            "heightPx": 59
+          },
+          {
+            "time": 15.939,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 16.064,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 16.188,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 16.562,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 16.687,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 16.811,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 16.936,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 17.06,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.185,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.309,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tell AI to quiz you with tiny five minute challenges\" (10 words) is on screen 2.23 s (±0.01 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Tell AI to quiz you with tiny five minute challenges",
+        "selector": "#cap-8",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 188.77,
+          "y": 901,
+          "width": 702.46,
+          "height": 118
+        },
+        "time": 17.169,
+        "words": 10,
+        "seconds": 2.233,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 16.811,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.936,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.06,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.185,
+            "opacity": 0.74,
+            "heightPx": 118
+          },
+          {
+            "time": 17.309,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 17.434,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 17.558,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 18.928,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 19.053,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 19.177,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 19.302,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 19.426,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.551,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.675,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"on what you just learned.\" (5 words) is on screen 0.97 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "on what you just learned.",
+        "selector": "#cap-9",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 254.44,
+          "y": 930.5,
+          "width": 571.1199999999999,
+          "height": 59
+        },
+        "time": 19.434,
+        "words": 5,
+        "seconds": 0.973,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 19.177,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.302,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.426,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.551,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 19.675,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 19.8,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 19.924,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.049,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.173,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.298,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.422,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.547,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.671,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"And I saved the best one for last.\" (8 words) is on screen 1.47 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "And I saved the best one for last.",
+        "selector": "#cap-10",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 167.23,
+          "y": 930.5,
+          "width": 745.54,
+          "height": 59
+        },
+        "time": 20.57,
+        "words": 8,
+        "seconds": 1.471,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 20.298,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.422,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.547,
+            "opacity": 0.29,
+            "heightPx": 59
+          },
+          {
+            "time": 20.671,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.796,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 20.92,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 21.045,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 21.543,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 21.668,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 21.792,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 21.917,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 22.041,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.166,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.29,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Code four, slash review.\" (4 words) is on screen 1.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Code four, slash review.",
+        "selector": "#cap-11",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 269.3,
+          "y": 930.5,
+          "width": 541.3900000000001,
+          "height": 59
+        },
+        "time": 22.469,
+        "words": 4,
+        "seconds": 1.035,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 22.166,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.29,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.415,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.539,
+            "opacity": 0.96,
+            "heightPx": 59
+          },
+          {
+            "time": 22.664,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 22.788,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 22.913,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 23.037,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 23.162,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 23.287,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 23.411,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 23.536,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.66,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.785,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Write your own solution first.\" (5 words) is on screen 1.07 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Write your own solution first.",
+        "selector": "#cap-12",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 214.59,
+          "y": 930.5,
+          "width": 650.8,
+          "height": 59
+        },
+        "time": 23.94,
+        "words": 5,
+        "seconds": 1.066,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 23.66,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.785,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.909,
+            "opacity": 0.41,
+            "heightPx": 59
+          },
+          {
+            "time": 24.034,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.158,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.283,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.407,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.532,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.656,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.781,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 24.905,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 25.03,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.154,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.279,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Then let AI critique it like a senior engineer.\" (9 words) is on screen 2.19 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Then let AI critique it like a senior engineer.",
+        "selector": "#cap-13",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 163.42,
+          "y": 901,
+          "width": 753.14,
+          "height": 118
+        },
+        "time": 25.24,
+        "words": 9,
+        "seconds": 2.195,
+        "floorSeconds": 2.4,
+        "measured": [
+          {
+            "time": 24.905,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.03,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.154,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.279,
+            "opacity": 0.94,
+            "heightPx": 118
+          },
+          {
+            "time": 25.403,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 25.528,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 25.653,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 27.022,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 27.147,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 27.271,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 27.396,
+            "opacity": 1,
+            "heightPx": 118
+          },
+          {
+            "time": 27.52,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.645,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.769,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 243
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

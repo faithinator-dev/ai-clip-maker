@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1920">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/TextPlugin.min.js"></script>
+    <style>
+      :root {
+        --ground: #13110F;
+        --ground-grad: #1E1814;
+        --accent: #CD6E58;
+        --ink: #EFECE6;
+        --card-bg: #1B1916;
+        --font-display: 'Inter', sans-serif;
+        --font-mono: 'JetBrains Mono', monospace;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 10%, var(--ground-grad), var(--ground));
+        color: var(--ink);
+        font-family: var(--font-display);
+      }
+      #root {
+        width: 100%; height: 100%;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 40px 40px;
+      }
+      #ui-card {
+        background: var(--card-bg);
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 18px;
+        padding: 40px;
+        width: 800px;
+        height: 500px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      #card-header { display: flex; gap: 8px; margin-bottom: 20px; }
+      .dot { width: 12px; height: 12px; border-radius: 50%; }
+      #code-area {
+        font-family: var(--font-mono);
+        font-size: 24px;
+        color: var(--ink);
+      }
+      .clip {
+        position: absolute;
+        font-size: 48px;
+        width: 800px;
+        text-align: center;
+        top: 1000px;
+      }
+      .accent { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <div data-motion-blur-samples="64" data-motion-blur-shutter="720" data-motion-blur-events="on" data-motion-blur="on" data-hf-id="hf-khzd" id="root" data-composition-id="main" data-start="0" data-duration="30.26" data-width="1080" data-height="1920">
+      <p data-hf-studio-original-inline-translate="" style="z-index: 1; translate: 0px -481.773px; color: rgb(180, 124, 89); text-transform: capitalize; font-family: &quot;FeatureHeadline&quot;, ui-sans-serif, system-ui, sans-serif; clip-path: inset(2px round 0px)" data-hf-id="hf-f1dl" id="cap-2-2-2-2-2" class="clip" data-start="22.44" data-duration="4.51" data-track-index="4" data-layout-allow-safe-zone="true" data-media-start="0">/ Review</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 1; translate: 0px -481.773px; color: rgb(180, 124, 89); text-transform: capitalize; font-family: &quot;FeatureHeadline&quot;, ui-sans-serif, system-ui, sans-serif; clip-path: inset(2px round 0px)" data-hf-id="hf-iyr0" id="cap-2-2-2-2" class="clip" data-start="15.76" data-duration="4.51" data-track-index="4" data-layout-allow-safe-zone="true" data-media-start="0">/ Drill</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 1; translate: 0px -481.773px; color: rgb(180, 124, 89); text-transform: capitalize; font-family: &quot;FeatureHeadline&quot;, ui-sans-serif, system-ui, sans-serif; clip-path: inset(2px round 0px)" data-hf-id="hf-dqr3" id="cap-2-2-2" class="clip" data-start="11.25" data-duration="4.51" data-track-index="4" data-layout-allow-safe-zone="true" data-media-start="0">/Explain</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 1; translate: 0px -481.773px; color: rgb(180, 124, 89); text-transform: capitalize; font-family: &quot;FeatureHeadline&quot;, ui-sans-serif, system-ui, sans-serif; clip-path: inset(2px round 0px)" data-hf-id="hf-fowp" id="cap-2-2" class="clip" data-start="4.18" data-duration="7.07" data-track-index="4" data-layout-allow-safe-zone="true" data-media-start="0">/debug</p>
+      <audio data-hf-id="hf-x0do" id="vo-audio" src="assets/audio_mix.wav" data-start="0" data-duration="30.26" data-track-index="15" data-has-audio="true"></audio>
+      
+      <div data-hf-id="hf-rd2h" id="ui-card" class="clip" data-start="0" data-duration="30.26" data-track-index="18" style="top: 500px; z-index: 0">
+        <div data-hf-id="hf-llcz" id="card-header">
+          <div data-hf-id="hf-wbw1" class="dot" style="background:#FF5F56;"></div>
+          <div data-hf-id="hf-qh0q" class="dot" style="background:#FFBD2E;"></div>
+          <div data-hf-id="hf-x2o3" class="dot" style="background:#27C93F;"></div>
+        </div>
+        <div data-hf-id="hf-5nqw" id="code-area">
+          <p data-hf-id="hf-xwsu" id="code-content" class="clip" data-start="0" data-duration="30.26" data-track-index="1">AI prompt display</p>
+          <p data-hf-id="hf-gmks" id="explanation-content" class="clip" data-start="0" data-duration="30.26" data-track-index="0" style="font-size: 24px; color: #aaa; margin-top: 20px;"></p>
+        </div>
+      </div>
+      
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -284.985px" data-hf-id="hf-e3dn" id="cap-0" class="clip" data-start="0" data-duration="1.98" data-track-index="2" data-layout-allow-safe-zone="true">Stop letting AI write your code for you.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -282.858px" data-hf-id="hf-whxv" id="cap-1" class="clip" data-start="2.2" data-duration="1.78" data-track-index="3" data-layout-allow-safe-zone="true">Use these four prompts to actually learn it.</p>
+      <p data-hf-studio-original-inline-translate="" style="translate: 0px -307.771px" data-hf-id="hf-kbe5" id="cap-2" class="clip" data-start="4.18" data-duration="2.06" data-track-index="5" data-layout-allow-safe-zone="true">Code one, slash explain, paste any snippet</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -298.21px" data-hf-id="hf-sxpq" id="cap-3" class="clip" data-start="6.24" data-duration="2.18" data-track-index="6" data-layout-allow-safe-zone="true">and ask it to walk through every line like a mentor.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -278.827px" data-hf-id="hf-dp3a" id="cap-4" class="clip" data-start="8.64" data-duration="1.44" data-track-index="7" data-layout-allow-safe-zone="true">You go from guessing to getting it.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: -2px -284.985px" data-hf-id="hf-rnh2" id="cap-5" class="clip" data-start="10.28" data-duration="2.5" data-track-index="8" data-layout-allow-safe-zone="true">Never ask for the fix.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: -2px -303.818px" data-hf-id="hf-wn0c" id="cap-6" class="clip" data-start="13.02" data-duration="2.3" data-track-index="9" data-layout-allow-safe-zone="true">Ask for one hint at a time until you solve it yourself.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: -2px -302.516px" data-hf-id="hf-1o7p" id="cap-7" class="clip" data-start="15.76" data-duration="1.18" data-track-index="10" data-layout-allow-safe-zone="true"></p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -310.506px" data-hf-id="hf-b78r" id="cap-8" class="clip" data-start="17.12" data-duration="2.28" data-track-index="11" data-layout-allow-safe-zone="true">Tell AI to quiz you with tiny five minute challenges</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -272.849px" data-hf-id="hf-1s9c" id="cap-9" class="clip" data-start="19.4" data-duration="1.0" data-track-index="12" data-layout-allow-safe-zone="true">on what you just learned.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: 0px -278.78px" data-hf-id="hf-6lqv" id="cap-10" class="clip" data-start="20.52" data-duration="1.5" data-track-index="13" data-layout-allow-safe-zone="true">And I saved the best one for last.</p>
+      
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: -2px -275.183px" data-hf-id="hf-dxwp" id="cap-12" class="clip" data-start="23.88" data-duration="1.1" data-track-index="15" data-layout-allow-safe-zone="true">Write your own solution first.</p>
+      <p data-hf-studio-original-inline-translate="" style="z-index: 3; translate: -2px -305.501px" data-hf-id="hf-6ohv" id="cap-13" class="clip" data-start="25.18" data-duration="2.24" data-track-index="16" data-layout-allow-safe-zone="true">Then let AI critique it like a senior engineer.</p>
+      <p style="z-index: 3" data-hf-id="hf-vkrs" id="cap-14" class="clip" data-start="27.42" data-duration="2.84" data-track-index="17" data-layout-allow-safe-zone="true">Hit follow so you build smarter with AI every day.</p>
+    </div>
+    <script>
+      gsap.registerPlugin(TextPlugin);
+gsap.set("#cap-14", { x: 0, y: -303.301 });
+      const tl = gsap.timeline({ paused: true });
+      
+      // Card appearance and micro-motion
+      tl.fromTo("#ui-card", { opacity: 0, y: 100 }, { opacity: 1, y: 0, duration: 0.8, ease: "power4.out" }, 0);
+      tl.to("#ui-card", { y: "+=10", duration: 2, repeat: -1, yoyo: true, ease: "sine.inOut" }, 0.8);
+
+      // Simulation of command typing
+      const updates = [
+        { time: 4.18, cmd: "> /explain", expl: "Walk through every line." },
+        { time: 10.28, cmd: "> /debug", expl: "Get hints, not the fix." },
+        { time: 15.76, cmd: "> /drill", expl: "Quiz with challenges." },
+        { time: 22.44, cmd: "> /review", expl: "Critique your solution." }
+      ];
+      
+      updates.forEach(update => {
+        tl.to("#code-content", { text: update.cmd, duration: 0.3, ease: "none" }, update.time);
+        tl.to("#explanation-content", { text: update.expl, duration: 0.3, ease: "none" }, update.time + 0.3);
+      });
+
+      // Apply kinetic blur-in to all captions
+      document.querySelectorAll('.clip[id^="cap-"]').forEach((el) => {
+        tl.fromTo(el, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, parseFloat(el.getAttribute('data-start')));
+      });
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,373 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<p id=\"code-content\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#code-content",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\HomePC\\Downloads\\videos editing\\ai-coding-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"ui-card\"> is a timeline element that contains nested <div id=\"card-header\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#ui-card",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\HomePC\\Downloads\\videos editing\\ai-coding-reel\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"ui-card\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#cap-0",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "1.98",
+          "data-track-index": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 103.55,
+          "y": 980.5,
+          "width": 872.9,
+          "height": 59
+        },
+        "time": 1.681,
+        "rect": {
+          "left": 103.55,
+          "top": 980.5,
+          "right": 976.45,
+          "bottom": 1039.5,
+          "width": 872.9,
+          "height": 59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Stop letting AI write your code for you.",
+        "message": "<p> \"Stop letting AI write your code for you.\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.681,
+        "lastSeen": 1.681,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.681
+        ]
+      }
+    ],
+    "duration": 30.26,
+    "samples": [
+      1.681,
+      5.043,
+      8.406,
+      11.768,
+      15.13,
+      18.492,
+      21.854,
+      25.217,
+      28.579,
+      30.227
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.681,
+      8.406,
+      15.13,
+      21.854,
+      28.579
+    ],
+    "checked": 6,
+    "passed": 6
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Stop letting AI write your code for you.\" (8 words) is on screen 1.97 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Stop letting AI write your code for you.",
+        "selector": "#cap-0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 103.55,
+          "y": 980.5,
+          "width": 872.9,
+          "height": 59
+        },
+        "time": 0.039,
+        "words": 8,
+        "seconds": 1.969,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.125,
+            "opacity": 0.97,
+            "heightPx": 59
+          },
+          {
+            "time": 0.249,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 0.374,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 0.498,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 1.619,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 1.743,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 1.868,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 1.992,
+            "opacity": 1,
+            "heightPx": 59
+          },
+          {
+            "time": 2.117,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.241,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.366,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"AI prompt display\" renders at 24 px for 30.01 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "AI prompt display",
+        "selector": "#code-content",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 417.59,
+          "y": 850.83,
+          "width": 244.82,
+          "height": 31
+        },
+        "time": 0.249,
+        "times": [
+          0.249
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 30.011,
+        "elements": [
+          {
+            "selector": "#code-content",
+            "text": "AI prompt display",
+            "fontPx": 24,
+            "time": 0.249,
+            "seconds": 30.011
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.73 s (4.61–10.34 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.607,
+        "seconds": 5.729,
+        "floorSeconds": 3,
+        "until": 10.336
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.23 s (10.59–15.81 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 10.585,
+        "seconds": 5.23,
+        "floorSeconds": 3,
+        "until": 15.815
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 6.35 s (16.19–22.54 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 16.188,
+        "seconds": 6.351,
+        "floorSeconds": 3,
+        "until": 22.539
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.47 s (22.79–27.26 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 22.788,
+        "seconds": 4.472,
+        "floorSeconds": 3,
+        "until": 27.26
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 243
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
